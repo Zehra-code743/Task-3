@@ -1,6 +1,6 @@
 # Gemini 3.0 Research & Practical Task
 
-##AI NATIVE And DRIVEN DEVELOPMENT.30 DAYS CHALLENGE.TASK 3.
+## AI NATIVE And DRIVEN DEVELOPMENT.30 DAYS CHALLENGE.TASK 3.
 
 ## PART A — Research Questions (Short Answers)
 
@@ -126,3 +126,4 @@ Enable Preview Features:
 
 Check Output:
 Ensure gemini-3 (active) is shown.
+
